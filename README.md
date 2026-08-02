@@ -40,7 +40,7 @@ password-visibility-toggle/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/password-visibility-toggle.git
+git clone https://github.com/CodeWithPurnendra/Password-toggle.git
 ```
 
 ### 2. Navigate to the project directory
